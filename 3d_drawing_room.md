@@ -1,0 +1,1 @@
+![3d_drawing_room](https://github.com/dabbrata/Computer-Graphics/blob/master/3D_DRAWING_ROOM/output_image.png)
